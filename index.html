@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes, viewport-fit=cover">
 <title>Bhavesh weds Prachi | 25 February 2027</title>
 <meta name="description" content="Together with the blessings of our families, Bhavesh and Prachi invite you to celebrate their wedding on 25 February 2027 in Nagpur.">
 <meta name="theme-color" content="#3a0a14">
@@ -16,11 +16,11 @@
 :root{--plum:#3a0a14;--g1:#d9a12b;--g2:#ffe599;--cream:#fff9ee;--saf:#e8751a;--rose:#9e1b32;
 --gold:linear-gradient(135deg,#d9a12b,#ffe599 50%,#d9a12b);--glass:rgba(58,10,20,.8);--line:rgba(255,213,115,.58)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:100%;max-width:100%;overflow-x:hidden;position:relative}
+html,body{width:100%;max-width:100%;overflow-x:clip;position:relative;touch-action:manipulation}
 html{scroll-behavior:smooth;background:var(--plum);-webkit-text-size-adjust:100%}
 body{font-family:Lato,sans-serif;font-size:15px;color:var(--cream);line-height:1.65;
 background:linear-gradient(180deg,#3d0814 0%,#630e1e 16%,#8c1626 32%,#b52424 48%,#d44a1c 64%,#e67319 80%,#f29f24 100%)}
-.wrap{width:100%;max-width:440px;margin:0 auto;padding:0 20px 88px;position:relative;z-index:2;touch-action:pan-y}
+.wrap{width:100%;max-width:440px;margin:0 auto;padding:0 20px 88px;position:relative;z-index:2;touch-action:pan-y pinch-zoom}
 section{padding:52px 0 18px}
 h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600}
 h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
@@ -99,7 +99,7 @@ h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
 .mono{width:80px;height:80px;margin:0 auto 10px;border-radius:50%;border:1.5px solid var(--g1);display:grid;place-items:center;font:600 2rem 'Cinzel',serif;box-shadow:0 0 24px rgba(255,229,153,.38),inset 0 0 16px rgba(255,229,153,.14);color:var(--g2)}
 .meet-name{font-size:1.35rem;letter-spacing:.15em;margin:4px 0 8px}
 /* carousel */
-.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:20px -20px 0;padding:0 20px 6px;touch-action:pan-x}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:20px -20px 0;padding:0 20px 6px;touch-action:pan-x pinch-zoom}
 .car::-webkit-scrollbar{display:none}
 .ev{flex:0 0 85%;scroll-snap-align:center;padding:0;overflow:hidden;text-align:center}
 .ev svg{display:block;width:100%;height:120px}.ev .bd{padding:18px 16px 20px}
