@@ -11,7 +11,7 @@
 <meta property="og:description" content="You are warmly invited to the wedding of Bhavesh & Prachi. Haldi, Shadi and Reception, 24–26 February 2027, Nagpur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amita:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@600;700&family=Lato:wght@300;400;700&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;600&family=Quicksand:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amita:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Dancing+Script:wght@600;700&family=Lato:wght@300;400;700&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;600&family=Quicksand:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
 <style>
 :root{--plum:#3a0a14;--g1:#d9a12b;--g2:#ffe599;--cream:#fff9ee;--saf:#e8751a;--rose:#9e1b32;
 --gold:linear-gradient(135deg,#d9a12b,#ffe599 50%,#d9a12b);--glass:rgba(58,10,20,.8);--line:rgba(255,213,115,.58)}
@@ -53,7 +53,6 @@ h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
 #hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:40px 0 22px;position:relative;text-align:center;overflow:hidden}
 #hero .names{font-size:clamp(1.85rem,8.8vw,2.55rem);letter-spacing:.2em;margin-right:-.2em;line-height:1.15;text-shadow:0 0 24px rgba(255,214,120,.65)}
 #hero svg.art{width:100%;max-width:380px;height:auto;margin:0 auto;z-index:1;display:block}
-.mist{position:absolute;left:0;right:0;bottom:14px;height:76px;background:radial-gradient(ellipse at 50% 100%,rgba(255,214,125,.32),transparent 70%);filter:blur(12px);z-index:0;pointer-events:none}
 .down{margin-top:24px;animation:bob 1.8s infinite}@keyframes bob{50%{transform:translateY(6px)}}
 /* hero bell & calm havan fire animations */
 .bell-l{transform-origin:254px 68px;animation:bellSwingL 3.6s ease-in-out infinite}
@@ -111,6 +110,11 @@ h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
 .meet-desc{font-family:'Quicksand',sans-serif;font-weight:500;font-size:.86rem;line-height:1.55}
 .couple-photo{width:100%;max-width:320px;margin:18px auto 6px;border-radius:20px;overflow:hidden;border:1.5px solid var(--line);box-shadow:0 14px 36px rgba(42,6,14,.42);background:var(--glass)}
 .couple-photo img{width:100%;height:auto;display:block}
+.story-note{margin-top:26px;padding:30px 22px 26px;text-align:center;position:relative;border-radius:14px;background:linear-gradient(150deg,rgba(46,8,16,.86) 0%,rgba(28,4,10,.92) 100%);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,229,153,.32);box-shadow:inset 0 1px 0 rgba(255,246,220,.16),0 18px 42px rgba(24,3,8,.42)}
+.story-note::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:36px;height:1.5px;border-radius:2px;background:linear-gradient(90deg,transparent,rgba(255,229,153,.8),transparent)}
+.story-note .st-verse{font-family:'Cormorant Garamond',serif;font-style:normal;font-weight:500;font-size:clamp(1.2rem,4.4vw,1.34rem);line-height:1.85;color:#fffaf0;letter-spacing:.015em;text-shadow:0 1px 6px rgba(24,3,8,.5)}
+.story-note .st-title{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.05rem,3.8vw,1.22rem);letter-spacing:.18em;text-transform:uppercase;color:var(--g2);margin:6px -.18em 16px 0;opacity:.96}
+.story-note .st-heart{color:var(--g2);margin-left:4px;font-size:1.05em}
 /* carousel */
 .car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:20px -20px 0;padding:0 20px 6px;touch-action:pan-x pan-y}
 .car::-webkit-scrollbar{display:none}
@@ -360,7 +364,6 @@ h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
     <line x1="48" y1="326" x2="472" y2="326" stroke="url(#bellGold)" stroke-width="1.6" opacity=".88"/>
   </svg>
 
-  <div class="mist"></div>
   <div class="sp down" style="z-index:1">Scroll down<br>↓</div>
 </section>
 
@@ -396,7 +399,12 @@ h2{font-size:1.75rem;text-align:center;letter-spacing:.07em;line-height:1.25}
   <div class="two">
     <div class="card center"><p class="sp">The Groom</p><h3 class="couple-name meet-name">Bhavesh</h3><p class="meet-desc">Steady and kind — he says he fell first and fell harder. Happiest with family around him. He knows he has found the one.</p></div>
     <div class="card center"><p class="sp">The Bride</p><h3 class="couple-name meet-name">Prachi</h3><p class="meet-desc">Warm, graceful and quietly determined — she lights up every room she walks into. A home chef and lover of long walks, she found in Bhavesh a calm that felt like home.</p></div>
-  </div></section>
+  </div>
+  <div class="story-note">
+    <p class="st-title">A Tale of Love</p>
+    <p class="st-verse">From tiny school bags to wedding vows,<br>From childhood memories to grown-up dreams.<br>One beautiful story of laughter, friendship and love,<br>Grown with time, now unfolding into forever...<span class="st-heart" aria-hidden="true">♥</span></p>
+  </div>
+</section>
 
 <!-- Events -->
 <section class="rv"><h2 class="hd-festive">Celebrate With Us</h2>
